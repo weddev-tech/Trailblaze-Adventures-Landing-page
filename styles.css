@@ -1,0 +1,294 @@
+/* TRAILBLAZE ADVENTURES - INSTRUCTOR PROVIDED STYLESHEET */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #26332d;
+    line-height: 1.6;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #173c32;
+    color: white;
+    padding: 18px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    margin: 0;
+    font-size: 23px;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f2c879;
+}
+
+.hero {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background-image: linear-gradient(rgba(12, 35, 29, 0.68), rgba(12, 35, 29, 0.68)), url("https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.hero h2 {
+    max-width: 650px;
+    margin: 10px 0;
+    font-size: 52px;
+    line-height: 1.1;
+}
+
+.hero p:not(.eyebrow) {
+    max-width: 620px;
+    font-size: 18px;
+}
+
+.eyebrow {
+    color: #c18b3d;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero .eyebrow {
+    color: #f2c879;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 22px;
+    border-radius: 4px;
+    background-color: #c18b3d;
+    color: #172c25;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #e0ad5b;
+}
+
+.section {
+    padding: 75px 0;
+}
+
+.section-title {
+    margin: 5px 0 12px;
+    font-size: 36px;
+    color: #173c32;
+}
+
+.section-intro {
+    max-width: 700px;
+    margin-bottom: 35px;
+}
+
+.adventure-list {
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.adventure-card {
+    flex: 1;
+    overflow: hidden;
+    border: 1px solid #e2e7e3;
+    border-radius: 7px;
+    background-color: white;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+}
+
+.adventure-card img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    margin-top: 0;
+    color: #173c32;
+}
+
+.card-content ul {
+    padding-left: 20px;
+}
+
+.why-section {
+    padding: 75px 0;
+    background-color: #eef3ef;
+}
+
+.benefit-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px 35px;
+    padding: 0;
+    list-style: none;
+}
+
+.benefit-list li {
+    padding: 20px;
+    border-left: 4px solid #c18b3d;
+    background-color: white;
+}
+
+.benefit-list h3 {
+    margin: 0 0 5px;
+    color: #173c32;
+}
+
+.benefit-list p {
+    margin: 0;
+}
+
+.testimonial-section {
+    padding: 75px 0;
+    text-align: center;
+    background-color: #173c32;
+    color: white;
+}
+
+.testimonial {
+    max-width: 800px;
+}
+
+.testimonial h2 {
+    font-size: 34px;
+}
+
+.testimonial blockquote {
+    margin: 25px 0;
+    font-size: 21px;
+    font-style: italic;
+}
+
+.testimonial .eyebrow {
+    color: #f2c879;
+}
+
+.customer-name {
+    margin-bottom: 0;
+    font-weight: bold;
+}
+
+.customer-detail {
+    margin-top: 0;
+    color: #d7e2dc;
+}
+
+.contact-section {
+    padding: 75px 0;
+    text-align: center;
+    background-color: #dce8df;
+}
+
+.contact-section h2 {
+    margin: 5px 0 10px;
+    color: #173c32;
+    font-size: 36px;
+}
+
+.contact-section .container > p:not(.eyebrow):not(.email-address) {
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.button-light {
+    background-color: #173c32;
+    color: white;
+}
+
+.button-light:hover {
+    background-color: #285b4b;
+}
+
+.email-address {
+    font-weight: bold;
+}
+
+footer {
+    padding: 18px 0;
+    text-align: center;
+    background-color: #102b23;
+    color: white;
+    font-size: 13px;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 750px) {
+    .header-content {
+        justify-content: center;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h2 {
+        font-size: 38px;
+    }
+
+    .adventure-list {
+        flex-direction: column;
+    }
+
+    .benefit-list {
+        grid-template-columns: 1fr;
+    }
+}
